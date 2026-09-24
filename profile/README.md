@@ -1,43 +1,50 @@
-## Transformamos la complejidad técnica en sistemas eficientes, éticos y escalables
+# Pukio Tech
 
-En **Vectorial**, no solo implementamos tecnología; trazamos la dirección del crecimiento digital a través de la Ingeniería de Sistemas de vanguardia y la Inteligencia Artificial responsable. Nos especializamos en cerrar la brecha entre el desarrollo de software y la infraestructura crítica.
+Desarrollo de software a la medida, sistemas web e infraestructura sin intermediarios.
 
----
-
-### 🛠️ Nuestras Verticales de Experticia
-
-- **Automatización e IA Ética**  
-  Diseño de soluciones inteligentes bajo principios de transparencia y responsabilidad.
-
-- **Arquitectura y Despliegue**  
-  Especialistas en la orquestación de contenedores con Docker, gestión de procesos con PM2 y monitoreo de servidores Linux para asegurar una alta disponibilidad.
-
-- **Desarrollo Web de Alto Rendimiento**  
-  Creación de ecosistemas digitales robustos y optimizados.
-
-- **Data Insights**  
-  Visualización avanzada para convertir datos en decisiones estratégicas.
+Sitio Web: https://pukio.lat
+LinkedIn: https://linkedin.com/company/pukio-tech
+Ubicación: Chiclayo, Perú
 
 ---
 
-### 🚀 Innovación en Acción
+### Sobre Pukio Tech
 
-Creemos en el valor de la evidencia. Por ello, este espacio sirve como un nodo de conocimiento donde compartimos:
-
-- **Pruebas de Concepto (PoC)**  
-  Validaciones técnicas de nuevas herramientas de IA.
-
-- **DevOps & Infraestructura**  
-  Configuraciones reales de servidores y flujos de despliegue.
-
-- **Ingeniería de Sistemas**  
-  Reflexiones sobre arquitectura de software y ética digital.
+En Pukio Tech (pukyu = manantial/fuente en quechua) transformamos requerimientos complejos en plataformas estables, rápidas y escalables. Somos el punto de origen de soluciones digitales diseñadas con rigor técnico, código limpio y soporte técnico directo de ingenieros.
 
 ---
 
-**Vectorial** es el punto donde la lógica del código se encuentra con la visión estratégica.
+### Lo que hacemos
+
+- Desarrollo Web & Ecommerce: Sitios corporativos, landing pages de alta conversión y tiendas virtuales optimizadas para máxima velocidad y SEO.
+- Mantenimiento & Soporte Web: Diagnóstico de fallas, desinfección de malware, optimización de velocidad de carga y actualización de plataformas.
+- Software a la Medida: Sistemas de gestión (ERP/CRM), paneles administrativos y plataformas web adaptadas a la lógica de negocio.
+- Configuración de VPS & Cloud: Despliegue de aplicaciones, hardening de seguridad y optimización de servidores en la nube.
+- Administración Linux & Registros DNS: Mantenimiento de infraestructura Linux, configuración avanzada de registros DNS y certificados SSL.
 
 ---
 
-> **P.D.**  
-> Aunque nos mueve la precisión matemática, mantenemos nuestra agilidad gracias a *Pixel* (nuestra mascota 🐈‍⬛), quien nos recuerda que incluso el sistema más complejo debe ser intuitivo y veloz.
+### Nuestra Propuesta de Valor
+
+- Análisis Previo: Estudiamos a fondo la lógica de tu negocio antes de lanzar una propuesta.
+- Cotizaciones Coherentes: Costos transparentes y ajustados a la escala real de tu proyecto, sin cargos ocultos.
+- Atención Directa: Comunicación sin intermediarios; hablas y resuelves directamente con los ingenieros.
+
+---
+
+### Stack Tecnológico & Herramientas
+
+- Frontend   : HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS
+- Backend    : Node.js, Express, Python
+- Databases  : PostgreSQL, MySQL, MongoDB, Redis
+- DevOps & TI: Linux (Ubuntu/Debian), Docker, Nginx, PM2, Cloudflare, DNS, VPS Management
+
+---
+
+### Contacto & Cotizaciones
+
+¿Tienes un proyecto en mente o un problema técnico por resolver?
+
+- Sitio Web: https://pukio.lat
+- Correo: contacto.pukio@gmail.com
+- Ubicación: Chiclayo, Lambayeque, Perú
